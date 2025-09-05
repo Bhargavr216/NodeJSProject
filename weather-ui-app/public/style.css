@@ -1,0 +1,92 @@
+/* Body with gradient background */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  height: 100vh;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Container styling */
+.container {
+  background: rgba(255, 255, 255, 0.95);
+  padding: 40px 30px;
+  border-radius: 15px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+  width: 350px;
+  text-align: center;
+  color: #333;
+}
+
+/* Title */
+h1 {
+  margin-bottom: 30px;
+  color: #4b0082;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+/* Select and button styles */
+select, button {
+  padding: 12px;
+  font-size: 16px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  margin-bottom: 20px;
+  width: 100%;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.3);
+}
+
+/* Select dropdown styling */
+select {
+  background: #f0f4ff;
+  color: #4b0082;
+}
+
+/* Button styling */
+button {
+  background: #764ba2;
+  color: white;
+  font-weight: 600;
+}
+
+button:hover {
+  background: #667eea;
+  box-shadow: 0 6px 18px rgba(102, 126, 234, 0.6);
+}
+
+/* Weather result container */
+#weatherResult {
+  margin-top: 20px;
+  font-size: 18px;
+  min-height: 80px;
+  opacity: 0;
+  animation: fadeIn 1s forwards;
+  color: #4b0082;
+}
+
+/* Fade-in animation */
+@keyframes fadeIn {
+  to {
+    opacity: 1;
+  }
+}
+
+/* Weather data headings */
+#weatherResult h2 {
+  margin-bottom: 8px;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+/* Weather data paragraphs */
+#weatherResult p {
+  margin: 4px 0;
+  font-weight: 500;
+}
